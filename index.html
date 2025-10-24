@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kariri Bank - Revolução Bancária Digital</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+</head>
+<body class="bg-gray-50">
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero Section with Vanta.js Animation -->
+    <section id="hero" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div id="vanta-bg" class="absolute inset-0 w-full h-full"></div>
+        <div class="relative z-10 text-center text-white px-4">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">
+                Kariri Bank
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-700">Inovação financeira em movimento</p>
+            <div class="flex gap-4 justify-center flex-wrap">
+                <a href="#servicos" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105">
+                Conheça Nossos Serviços
+                </a>
+                <a href="investidores.html" class="border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white px-8 py-3 rounded-full font-semibold transition-all duration-300">
+                Para Investidores
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Tecnologia e Inovação para o Futuro Financeiro</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        O Kariri Bank nasce com o propósito de transformar a forma como as pessoas e empresas lidam com o dinheiro. 
+                        Nosso objetivo é construir um banco digital moderno, ágil e totalmente integrado por meio de APIs de terceiros, 
+                        reduzindo custos operacionais e acelerando o lançamento de soluções financeiras completas.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Queremos democratizar o acesso a serviços bancários de qualidade, com simplicidade, 
+                        segurança e eficiência, conectando pessoas, empresas e investidores em uma plataforma confiável e escalável.
+                    </p>
+                </div>
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl transform rotate-3"></div>
+                    <img src="http://static.photos/technology/640x360/42" alt="Tecnologia Financeira" class="relative rounded-2xl shadow-2xl transform -rotate-3">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Nossos Serviços</h2>
+                <p class="text-xl text-gray-600">Soluções completas para suas necessidades financeiras</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Boleto Service -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="file-text" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Boletos Bancários</h3>
+                    <p class="text-gray-600 mb-4">
+                        Emissão e registro automáticos junto aos principais bancos, com confirmação em tempo real.
+                    </p>
+                    <div class="flex items-center text-blue-600 font-semibold">
+                        <span>Saiba mais</span>
+                        <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </div>
+                </div>
+
+                <!-- Desconto de Títulos -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="trending-up" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Desconto de Títulos</h3>
+                        <p class="text-gray-600 mb-4">
+                            Antecipação de recebíveis com análise rápida e taxas competitivas.
+                        </p>
+                        <div class="flex items-center text-blue-600 font-semibold">
+                            <span>Saiba mais</span>
+                            <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </div>
+                    </div>
+
+                <!-- Custódia -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="shield" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Custódia Digital</h3>
+                    <p class="text-gray-600 mb-4">
+                        Segurança e registro dos valores movimentados com auditoria completa.
+                    </p>
+                    <div class="flex items-center text-blue-600 font-semibold">
+                        <span>Saiba mais</span>
+                        <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </div>
+                </div>
+
+                <!-- Cartão de Crédito -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="credit-card" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Cartão Digital</h3>
+                    <p class="text-gray-600 mb-4">
+                        Emissão de cartões físicos e virtuais com tokenização de segurança.
+                    </p>
+                    <div class="flex items-center text-blue-600 font-semibold">
+                        <span>Saiba mais</span>
+                        <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Integration Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Tecnologia por APIs</h2>
+                <p class="text-xl text-gray-600">Infraestrutura robusta com soluções homologadas</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="p-6">
+                    <div class="text-blue-600 mb-4 mx-auto">
+                        <i data-feather="cpu" class="w-16 h-16"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Infraestrutura Escalável</div>
+                    <p class="text-gray-600">
+                        Utilizamos APIs de terceiros testadas e homologadas para operações críticas.
+                    </p>
+                </div>
+
+                <div class="p-6">
+                    <div class="text-blue-600 mb-4 mx-auto">
+                        <i data-feather="zap" class="w-16 h-16"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Agilidade no Lançamento</div>
+                    <p class="text-gray-600">
+                        Redução de custos operacionais e aceleração na implementação de serviços.
+                    </p>
+                </div>
+
+                <div class="p-6">
+                    <div class="text-blue-600 mb-4 mx-auto">
+                        <i data-feather="lock" class="w-16 h-16"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Conformidade Total</div>
+                    <p class="text-gray-600">
+                        Total conformidade com as normas do Banco Central e regulamentações vigentes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        
+        // Initialize Vanta.js animation
+        VANTA.NET({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x3b82f6,
+            backgroundColor: 0xf8fafc,
+            points: 10.00,
+            maxDistance: 25.00,
+            spacing: 18.00
+        });
+    </script>
+</body>
+</html>
